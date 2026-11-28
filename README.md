@@ -1,105 +1,61 @@
 # Agile Project Management & Technical Documentation Framework
 
-**Practical project coordination, technical documentation and reusable workflow resources for teams using GitHub.**
+A practical, repository-native workflow for small technical and documentation teams using GitHub Issues, Projects, pull requests, and Markdown templates.
 
-This repository provides a structured foundation for coordinating technical projects, organising deliverables, improving team collaboration and maintaining clear, traceable project documentation.
+> **Status:** runnable baseline (manual GitHub Projects setup). No custom automation is included until a tested workflow is added.
 
-It is designed particularly for:
+## 15-minute setup
 
-- Technical Coordinators
-- Non-coding Project Managers
-- Technical Documentation Specialists
-- Founders and engineering teams
-- Businesses and teams seeking more structured, accountable and efficient project delivery
+1. Create a GitHub Project named **Delivery Board**.
+2. Add these fields:
+   - **Status**: `Backlog`, `Ready`, `In Progress`, `In Review`, `Done`, `Blocked`
+   - **Priority**: `P0`, `P1`, `P2`, `P3`
+   - **Sprint**: text or iteration field
+   - **Acceptance Criteria**: text or plain checklist inside the issue
+3. Create the labels used by the issue templates: `bug`, `enhancement`, `documentation`, `needs-refinement`, `blocked`, `priority-p0`, `priority-p1`, `priority-p2`, and `priority-p3`.
+4. Add repository issues to the project and set their Status field manually.
+5. Use one issue per deliverable. Use the feature or bug template for intake; use the pull request template for review.
+6. Keep an item in **In Progress** only when one owner is accountable.
+7. Move an item to **In Review** only after the pull request is linked and the acceptance checklist is complete.
+8. Move it to **Done** only after verification and closing the linked issue.
 
-## 📂 Repository Resources
+## Working loop
 
-The repository currently includes the following reusable resources:
+```text
+Backlog -> Refine -> Ready -> In Progress -> In Review -> Done
+                                  \-> Blocked
+```
 
-### 1. Technical Project Coordination SOP
+- **Backlog:** captured, but incomplete or unprioritized.
+- **Ready:** owner, priority, outcome, and acceptance criteria are clear.
+- **In Progress:** actively worked by one accountable owner.
+- **Blocked:** stopped by a named dependency or unanswered decision.
+- **In Review:** implementation is complete and undergoing verification.
+- **Done:** acceptance criteria pass and the issue is closed.
 
-[📘 Technical Project Coordination SOP](PROJECT_MANAGEMENT_SOP.md)
+## Included
 
-The core operating procedure for technical project coordination, covering task management, sprint and issue lifecycles, project tracking, communication, documentation and quality controls.
+- [Workflow SOP](PROJECT_MANAGEMENT_SOP.md)
+- [Bug issue template](.github/ISSUE_TEMPLATE/bug_report.md)
+- [Feature issue template](.github/ISSUE_TEMPLATE/feature_request.md)
+- [Pull request template](.github/PULL_REQUEST_TEMPLATE.md)
 
-It also establishes proposed workflow automation practices. Automation described in the SOP should be regarded as a target operating model until the corresponding configurations and technical implementations are developed, tested and verified.
+## Example issue
 
-### 2. Bug Report Template
+Create an issue titled `Document the repository setup guide`, assign one owner, and apply `documentation` plus `priority-p1`. Add:
 
-[🐛 Bug Report Template](.github/ISSUE_TEMPLATE/bug_report.md)
+- **Outcome:** a new contributor can configure the project board in 15 minutes.
+- **Acceptance criteria:**
+  - [ ] Setup steps are numbered
+  - [ ] Every status is defined
+  - [ ] Required labels and fields are listed
+  - [ ] A reviewer has verified the instructions
+- **Definition of done:** the issue is closed after the pull request is merged and the linked README link is checked.
 
-A structured template for documenting software defects, reproduction steps, expected behaviour, technical environments and supporting evidence.
+## Scope and limitations
 
-### 3. Feature Request Template
+This baseline does not claim to be fully automated or suitable for every organization. GitHub Actions and project-board API automation should be added only after the manual process is tested by at least two people. Team-specific rules, security controls, and compliance requirements must be reviewed before adoption.
 
-[💡 Feature Request Template](.github/ISSUE_TEMPLATE/feature_request.md)
+## Author
 
-A practical template for defining problems, proposing improvements, specifying requirements, establishing acceptance criteria and evaluating alternative solutions.
-
-### 4. Pull Request Template
-
-[🔍 Pull Request Template](.github/PULL_REQUEST_TEMPLATE.md)
-
-A standardised format for describing proposed changes, linking related issues, documenting verification and supporting consistent review practices.
-
-## 🚀 How to Use This Framework
-
-1. **Understand the operating procedure:** Review the [Technical Project Coordination SOP](PROJECT_MANAGEMENT_SOP.md) and adapt its principles to your team's working environment.
-2. **Standardise task reporting:** Use the [Bug Report Template](.github/ISSUE_TEMPLATE/bug_report.md) and [Feature Request Template](.github/ISSUE_TEMPLATE/feature_request.md) to improve issue definition and task clarity.
-3. **Strengthen change management:** Apply the [Pull Request Template](.github/PULL_REQUEST_TEMPLATE.md) to document proposed changes, related issues and verification.
-4. **Configure project tracking:** Establish appropriate GitHub Projects boards, task statuses, labels, ownership and tracking fields.
-5. **Establish accountability:** Assign clear responsibilities, objectives, dependencies, acceptance criteria and completion requirements.
-6. **Monitor and verify execution:** Track progress, reviews and blockers, and verify deliverables against their defined acceptance criteria before sign-off.
-
-The resources are intended to be adapted to each project's scope, complexity, team structure and delivery requirements.
-
-## ⚙️ Workflow Automation & Future Development
-
-The framework is intended to evolve beyond documentation templates into a more integrated approach to project coordination, execution management and workflow automation.
-
-Potential development areas include:
-
-- Automated issue routing and GitHub Projects integration.
-- Workflow-driven task status transitions.
-- Pull request and issue lifecycle automation.
-- Automated documentation and quality checks.
-- Reusable GitHub Actions workflows.
-- Project reporting, milestone tracking and completion records.
-- Improved execution traceability, verification and reproducibility.
-
-**Implementation status:** These are proposed development areas, not representations of currently operational automation. Each capability will be documented as implemented only after its configuration, technical implementation and testing have been completed and verified.
-
-## 🎯 Guiding Principles
-
-- **Clarity:** Define objectives, responsibilities and deliverables.
-- **Structure:** Apply consistent processes to task definition and execution.
-- **Accountability:** Establish ownership and measurable completion requirements.
-- **Transparency:** Maintain traceable project activities and documented decisions.
-- **Quality assurance:** Review and verify work against agreed requirements.
-- **Evidence-based completion:** Support delivery claims with appropriate documentation and evidence.
-- **Human oversight:** Subject AI-assisted outputs to human verification for accuracy, relevance and instruction compliance.
-
-## 📈 Future Direction
-
-The longer-term objective is to develop this foundation into a comprehensive, reusable and reproducible project coordination and execution framework.
-
-The intended direction includes practical execution procedures, specialised workflows, application integrations, automation and quality-assurance mechanisms that can be adapted to different project types and organisational environments.
-
-The emphasis is on moving beyond task tracking towards structured execution, verifiable outcomes and repeatable delivery processes.
-
-## 🤝 Connect & Discuss
-
-Are you looking to improve your team's GitHub workflows, strengthen technical documentation or introduce more structured project coordination?
-
-I help founders, businesses and technical teams translate complex goals, rough ideas and operational requirements into organised processes, practical documentation and more efficient project execution.
-
-Whether you need clearer technical documentation, structured project workflows or improved delivery coordination, let's discuss how I can support your objectives.
-
-**Connect:**
-
-- [GitHub Profile — Obinna D. Ugoeke](https://github.com/obinnos)
-- [LinkedIn Profile — Obinna D. Ugoeke](https://www.linkedin.com/in/obinna-d-ugoeke-63b596276)
-
----
-
-**Repository Status:** Foundational framework under continuous development.
+Obinna D. Ugoeke, Snr — technical documentation, AI response evaluation, and project coordination.

@@ -1,29 +1,59 @@
 ---
 name: Bug Report
-about: Create a report to help us improve and fix an issue
-title: '[BUG] '
+authors:
+title: "[BUG] "
 labels: bug
-assignees: ''
-
+assignees: ""
 ---
 
-## 🐛 Bug Description
-A clear and concise description of what the bug is.
+## Summary
 
-## 🔄 Steps to Reproduce
-Steps to reproduce the behavior:
-1. Go to '...'
-2. Click on '....'
-3. Scroll down to '....'
-4. See error
+Describe the incorrect behavior in one or two sentences.
 
-## 🎯 Expected Behavior
-A clear and concise description of what you expected to happen.
+## Impact
 
-## 📱 Environment & Context
-- **OS:** [e.g. iOS 17, macOS]
-- **Browser/App:** [e.g. Safari, Chrome]
-- **Version:** [e.g. 1.0.0]
+Who or what is affected, and how severe is the impact?
 
-## 📌 Additional Context
-Add any other context, screenshots, or logs about the problem here.
+## Steps to Reproduce
+
+1. 
+2. 
+3. 
+
+## Actual Result
+
+What happened?
+
+## Expected Result
+
+What should have happened?
+
+## Environment
+
+- Product or repository:
+- Browser or operating system:
+- Version or commit:
+- Account or role, if relevant:
+
+## Evidence
+
+Screenshots, logs, command output, or links:
+
+## Acceptance Criteria
+
+- [ ] The issue is reproducible or a credible reproduction is documented
+- [ ] The cause or likely cause is identified
+- [ ] The fix does not introduce an unrelated behavior change
+- [ ] Verification evidence is linked
+
+## Dependencies
+
+- Blocks: #
+- Blocked by: #
+
+## Suggested Priority
+
+- [ ] P0 — urgent and potentially blocking delivery
+- [ ] P1 — high impact
+- [ ] P2 — normal
+- [ ] P3 — low
