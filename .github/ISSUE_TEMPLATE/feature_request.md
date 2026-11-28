@@ -1,26 +1,53 @@
 ---
-name: Feature Request
-about: Suggest an idea or new capability for this project
-title: '[FEATURE] '
+name: Feature or Deliverable Request
+about: Request a defined product, process, or documentation deliverable
+title: "[FEATURE] "
 labels: enhancement
-assignees: ''
-
+assignees: ""
 ---
 
-## 🎯 Problem Statement
-A clear and concise description of what the problem is. 
-*e.g., I'm always frustrated when [...]'*
+## Problem or Opportunity
 
-## 💡 Proposed Solution
-A clear and concise description of what you want to happen. Include any specific requirements or user flows.
+Describe the need, user, and consequence of inaction.
 
-## 📋 Acceptance Criteria
-- [ ] Requirement 1
-- [ ] Requirement 2
-- [ ] Requirement 3
+## Proposed Deliverable
 
-## 🔍 Alternatives Considered
-A clear and concise description of any alternative solutions or features you've considered.
+Describe the intended result, not only the preferred implementation.
 
-## 📌 Additional Context
-Add any other context, screenshots, or mockups about the feature request here.
+## Scope
+
+### In scope
+
+- 
+
+### Out of scope
+
+- 
+
+## Acceptance Criteria
+
+- [ ] A named user or audience is identified
+- [ ] The requested outcome is observable
+- [ ] Required links, evidence, or files are specified
+- [ ] Verification steps are documented
+- [ ] No private or confidential information is exposed
+
+## Owner and Timing
+
+- Accountable owner:
+- Target sprint or date:
+- Priority:
+
+## Dependencies and Risks
+
+- Blocks: #
+- Blocked by: #
+- Known risk:
+
+## Alternatives Considered
+
+Describe alternatives and why they were not selected.
+
+## Additional Context
+
+Links, screenshots, source material, or constraints:
