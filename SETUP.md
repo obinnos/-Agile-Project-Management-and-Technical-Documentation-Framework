@@ -1,4 +1,4 @@
-# Agile Project Management Framework
+# Agile Project Management and Technical Documentation Framework
 
 ## Labels
 - `bug` — reports an unexpected problem or broken behavior.
