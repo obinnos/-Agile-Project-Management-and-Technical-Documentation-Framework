@@ -1,5 +1,4 @@
-
-
+# Agile Project Management Framework
 
 ## Labels
 - `bug` — reports an unexpected problem or broken behavior.
