@@ -1,4 +1,4 @@
-# Agile Project Management & Technical Documentation Framework
+# Agile Project Management and Technical Documentation Framework
 
 A practical, repository-native workflow for small technical and documentation teams using GitHub Issues, Projects, pull requests, and Markdown templates.
 
