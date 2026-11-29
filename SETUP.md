@@ -1,14 +1,16 @@
 
 
+
 ## Labels
-- `documentation` — documentation work
-- `enhancement` — feature or improvement
-- `bug` — defect or broken behavior
-- `priority-p0` — urgent, immediate work
-- `priority-p1` — high priority
-- `priority-p2` — normal priority
-- `priority-p3` — low priority
-- `help wanted` — community assistance requested
+- `bug` — reports an unexpected problem or broken behavior.
+- `enhancement` — proposes a feature or improvement.
+- `documentation` — covers documentation work.
+- `needs-refinement` — requires clearer scope, outcome, or acceptance criteria.
+- `blocked` — work is stopped by a dependency or unanswered decision.
+- `priority-p0` — urgent; needs immediate attention.
+- `priority-p1` — high priority.
+- `priority-p2` — normal priority.
+- `priority-p3` — low priority.
 - `good first issue` — suitable for first-time contributors
 
 ## Board statuses
