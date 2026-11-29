@@ -38,15 +38,22 @@
 4. Add a **Sprint** field using text or iteration mode.
 5. Add **Acceptance Criteria** as a text field or issue checklist.
 6. Create the nine required repository labels.
-7. ## Add an issue to the board
+## Add an issue to the board
 1. Create or open an issue.
-2. Open **Projects** in the issue sidebar.
+2. In the issue’s right sidebar, find **Projects**.
 3. Select **Delivery Board**.
-4. Set **Status** to the appropriate column.
+4. In the project fields, set **Status** to the appropriate value.
+5. Set **Priority** to P0, P1, P2, or P3.
+6. Set **Sprint** if the issue belongs to one.
+7. Assign one accountable owner.
+8. Add the appropriate labels.
+9. Enter Acceptance Criteria in the issue or the project field.
 
 ## Verify setup
-- [ ] Required labels exist
-- [ ] Delivery Board is available
-- [ ] All six statuses exist
-- [ ] A test issue moves between statuses
-- [ ] The issue appears in the selected status column
+- [ ] All nine required labels exist.
+- [ ] The project named **Delivery Board** exists.
+- [ ] Status, Priority, Sprint, and Acceptance Criteria fields exist.
+- [ ] All six Status values are available.
+- [ ] A test issue can be added to **Delivery Board**.
+- [ ] The test issue can move between Status values.
+- [ ] A reviewer has verified the instructions.
